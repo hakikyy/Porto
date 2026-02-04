@@ -1,0 +1,127 @@
+/* Custom Styles */
+.wave-shape {
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+/* Scroll Animation Styles */
+[data-animate] {
+  opacity: 0;
+  animation: none;
+}
+
+[data-animate].animate-in {
+  animation: slideInUp 0.8s ease-out forwards;
+}
+
+[data-animate="slide-left"].animate-in {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+
+[data-animate="slide-right"].animate-in {
+  animation: slideInRight 0.8s ease-out forwards;
+}
+
+[data-animate="slide-up"].animate-in {
+  animation: slideInUp 0.8s ease-out forwards;
+}
+
+[data-animate="slide-down"].animate-in {
+  animation: slideInDown 0.8s ease-out forwards;
+}
+
+[data-animate="fade-in"].animate-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+[data-animate="scale-in"].animate-in {
+  animation: scaleIn 0.8s ease-out forwards;
+}
+
+/* Keyframe Animations */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Stagger animations */
+[data-animate]:nth-child(1).animate-in {
+  animation-delay: 0.1s;
+}
+
+[data-animate]:nth-child(2).animate-in {
+  animation-delay: 0.2s;
+}
+
+[data-animate]:nth-child(3).animate-in {
+  animation-delay: 0.3s;
+}
+
+[data-animate]:nth-child(4).animate-in {
+  animation-delay: 0.4s;
+}
+
+[data-animate]:nth-child(5).animate-in {
+  animation-delay: 0.5s;
+}
+
+[data-animate]:nth-child(6).animate-in {
+  animation-delay: 0.6s;
+}

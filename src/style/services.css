@@ -1,0 +1,9 @@
+/* Services Page Styles */
+.service-card-hover {
+  transition: all 0.3s duration-300;
+}
+
+.service-card-hover:hover {
+  box-shadow: 0 20px 25px -5px rgba(19, 200, 236, 0.1);
+  transform: translateY(-4px);
+}

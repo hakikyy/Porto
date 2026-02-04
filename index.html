@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>khusai Hakiki - Web Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config" src="src/style/tailwind.config.js"></script>
+  <link rel="stylesheet" href="src/style/custom.css" />
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark font-display text-[#111718] dark:text-white transition-colors duration-300">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <!-- TopNavBar -->
+      <header
+        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-10 py-4 sticky top-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md z-50">
+        <div class="flex items-center gap-4 text-primary">
+          <div class="size-6">
+            <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_6_330)">
+                <path clip-rule="evenodd"
+                  d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z"
+                  fill="currentColor" fill-rule="evenodd"></path>
+              </g>
+              <defs>
+                <clippath id="clip0_6_330">
+                  <rect fill="white" height="48" width="48"></rect>
+                </clippath>
+              </defs>
+            </svg>
+          </div>
+          <h2 class="text-[#111718] dark:text-white text-xl font-extrabold leading-tight tracking-[-0.015em]">
+            Khusai Hakiki</h2>
+        </div>
+        <div class="flex flex-1 justify-end gap-8">
+          <nav class="hidden md:flex items-center gap-9">
+            <a class="text-primary dark:text-primary text-sm font-bold border-b-2 border-primary"
+              href="index.html">Home</a>
+            <!-- <a class="text-[#111718] dark:text-slate-200 text-sm font-semibold hover:text-primary transition-colors"
+              href="#">Works</a> -->
+            <!-- <a class="text-[#111718] dark:text-slate-200 text-sm font-semibold hover:text-primary transition-colors"
+              href="services.html">Services</a> -->
+            <a class="text-[#111718] dark:text-slate-200 text-sm font-semibold hover:text-primary transition-colors"
+              href="about.html">About</a>
+          </nav>
+          <button id="theme-toggle"
+            class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            <span class="material-symbols-outlined text-[#111718] dark:text-white text-xl">dark_mode</span>
+          </button>
+          <a href="hire.html"
+            class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-transform">
+            Hire Me
+          </a>
+        </div>
+      </header>
+      <main class="flex-1">
+        <!-- HeroSection -->
+        <section class="relative bg-white dark:bg-background-dark pt-20 pb-32 overflow-hidden wave-shape" data-animate="slide-up">
+          <div class="max-w-[1200px] mx-auto px-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="flex flex-col gap-6 relative z-10" data-animate="slide-left">
+              <span class="text-primary font-bold tracking-widest uppercase text-sm">Welcome to my space</span>
+              <h1 class="text-[#111718] dark:text-white text-5xl md:text-7xl font-black leading-[1.1] tracking-tight">
+                Hello, I'm a <span class="text-primary">Web Developer</span>
+              </h1>
+              <p class="text-slate-500 dark:text-slate-400 text-lg md:text-xl max-w-md leading-relaxed">
+                Building fresh, professional, and trustworthy digital experiences with a clean aesthetic.
+              </p>
+              <div class="flex flex-wrap gap-4 mt-4">
+                <a href="https://github.com/hakikyy"
+                  class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary text-white text-base font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+                  View Works
+                </a>
+                <a href="https://drive.google.com/drive/u/0/folders/1DDNSjSbhV2hOE219x5WIp_mxxB5hTlAm"
+                  class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-white dark:bg-slate-800 border-2 border-primary text-primary text-base font-bold hover:bg-primary hover:text-white transition-all">
+                  Download CV
+                </a>
+              </div>
+            </div>
+            <div class="relative flex justify-center items-center" data-animate="slide-right">
+              <div class="w-full aspect-square bg-primary/10 rounded-full flex items-center justify-center relative">
+                <div class="w-[80%] aspect-square bg-primary/20 rounded-full absolute -top-10 -right-10"></div>
+                <img alt="Designer workspace setup with laptop"
+                  class="w-[90%] h-[90%] object-cover rounded-2xl shadow-2xl relative z-10"
+                  data-alt="Modern minimalist designer desk with laptop"
+                  src="src/assets/images/profile.png"/>
+              </div>
+            </div>
+          </div>
+          <!-- Decorative Element -->
+          <div class="absolute bottom-0 left-0 w-full h-24 bg-primary/5"></div>
+        </section>
+        <!-- SectionHeader: Works -->
+        <div class="max-w-[1200px] mx-auto px-10 mt-20" data-animate="fade-in">
+          <div class="flex items-center justify-between mb-8" data-animate="slide-up">
+            <div>
+              <h2 class="text-[#111718] dark:text-white text-3xl font-extrabold tracking-tight">Selected Works</h2>
+              <div class="h-1.5 w-20 bg-primary mt-2 rounded-full"></div>
+            </div>
+            <a class="text-primary font-bold text-sm flex items-center gap-2 hover:underline" href="https://github.com/hakikyy">
+              Explore All Projects <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </div>
+          <!-- ImageGrid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <a href="https://github.com/hakikyy/e-learning.app" target="_blank"
+      class="group relative bg-primary rounded-xl overflow-hidden aspect-[4/3] shadow-xl hover:-translate-y-2 transition-transform duration-300" data-animate="scale-in">
+      <div class="absolute inset-0 w-full h-full bg-gradient-to-b from-primary/20 to-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-white text-6xl opacity-30">auto_stories</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent flex flex-col justify-end p-8">
+        <p class="text-white text-2xl font-black leading-tight">E-Learning App</p>
+        <p class="text-white/80 text-sm mt-2 font-medium">Laravel • Blade • Education Platform</p>
+      </div>
+    </a>
+
+    <a href="https://github.com/hakikyy/Perpus-Online" target="_blank"
+      class="group relative bg-primary rounded-xl overflow-hidden aspect-[4/3] shadow-xl hover:-translate-y-2 transition-transform duration-300" data-animate="scale-in">
+      <div class="absolute inset-0 w-full h-full bg-gradient-to-b from-primary/20 to-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-white text-6xl opacity-30">library_books</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent flex flex-col justify-end p-8">
+        <p class="text-white text-2xl font-black leading-tight">Perpus Online</p>
+        <p class="text-white/80 text-sm mt-2 font-medium">Laravel • Blade • Library Management</p>
+      </div>
+    </a>
+
+    <a href="https://github.com/hakikyy/PPDS-Online" target="_blank"
+      class="group relative bg-primary rounded-xl overflow-hidden aspect-[4/3] shadow-xl hover:-translate-y-2 transition-transform duration-300" data-animate="scale-in">
+      <div class="absolute inset-0 w-full h-full bg-gradient-to-b from-primary/20 to-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-white text-6xl opacity-30">history_edu</span>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent flex flex-col justify-end p-8">
+        <p class="text-white text-2xl font-black leading-tight">PPDS Online</p>
+        <p class="text-white/80 text-sm mt-2 font-medium">Laravel • Blade • Learning Management</p>
+      </div>
+    </a>
+</div>
+        </div>
+        <!-- SectionHeader: Services -->
+        <div class="max-w-[1200px] mx-auto px-10 mt-32 mb-20" data-animate="fade-in">
+          <div class="text-center mb-16" data-animate="slide-up">
+            <h2 class="text-[#111718] dark:text-white text-3xl font-extrabold tracking-tight">Services Offered</h2>
+            <p class="text-slate-500 dark:text-slate-400 mt-4 max-w-xl mx-auto">Providing high-quality design solutions
+              tailored to your business goals and user needs.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-center">
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary transition-all" data-animate="scale-in">
+              <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">brush</span>
+              </div>
+              <h3 class="text-lg font-bold mb-3 dark:text-white">UI Design</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Creating beautiful, user-centered
+                interfaces for web and mobile apps.</p>
+            </div>
+            <!-- <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary transition-all" data-animate="scale-in">
+              <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">insights</span>
+              </div>
+              <h3 class="text-lg font-bold mb-3 dark:text-white">UX Strategy</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Defining product goals and mapping
+                out the user journey for success.</p>
+            </div> -->
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary transition-all" data-animate="scale-in">
+              <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">token</span>
+              </div>
+              <h3 class="text-lg font-bold mb-3 dark:text-white">Full Stack Development</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Building seamless end-to-end applications that bridge the gap between robust backend logic and intuitive user experiences.</p>
+            </div>
+            <div
+              class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 hover:border-primary transition-all" data-animate="scale-in">
+              <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                <span class="material-symbols-outlined text-primary text-3xl">code</span>
+              </div>
+              <h3 class="text-lg font-bold mb-3 dark:text-white">Prototyping</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Interactive high-fidelity prototypes
+                to test and validate ideas.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Call to Action -->
+        <!-- <section
+          class="bg-primary mx-4 md:mx-10 my-20 rounded-[2rem] p-12 md:p-20 text-center text-white relative overflow-hidden" data-animate="scale-in">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+          <div class="absolute bottom-0 left-0 w-48 h-48 bg-white/10 rounded-full -ml-24 -mb-24"></div>
+          <h2 class="text-4xl md:text-5xl font-black mb-6 relative z-10">Have a project in mind?</h2>
+          <p class="text-white/90 text-lg md:text-xl mb-10 max-w-2xl mx-auto relative z-10">
+            Let's work together to create something amazing that your users will love.
+          </p>
+          <a
+            href="hire.html"
+            class="bg-white text-primary px-10 py-4 rounded-full font-extrabold text-lg shadow-xl hover:scale-105 transition-transform relative z-10">
+            Get In Touch
+          </a>
+        </section> -->
+      </main>
+      <!-- Footer -->
+      <footer class="bg-white dark:bg-background-dark border-t border-slate-100 dark:border-slate-800 py-12 px-10">
+        <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-3xl">pentagon</span>
+            <span class="text-xl font-black dark:text-white">Khusai Hakiki</span>
+          </div>
+          <div class="flex gap-8">
+            <a class="text-slate-400 hover:text-primary transition-colors" href="https://www.linkedin.com/in/muhammad-khushai-hakiki-6699322a6/">LinkedIn</a>
+            <a class="text-slate-400 hover:text-primary transition-colors" href="https://www.instagram.com/hakikyy_">Instagram</a>
+          </div>
+          <p class="text-slate-400 text-sm">© 2026 Khusai Hakiki. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="src/js/theme-toggle.js"></script>
+  <script src="src/js/scroll-animation.js"></script>
+</body>
+
+</html>

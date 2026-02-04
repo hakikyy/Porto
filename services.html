@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Services - CreativeBlue Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config" src="src/style/tailwind.config.js"></script>
+    <link rel="stylesheet" href="src/style/custom.css" />
+    <link rel="stylesheet" href="src/style/services.css" />
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-[#111718] dark:text-white transition-colors duration-300">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <header
+                class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-10 py-4 sticky top-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md z-50">
+                <div class="flex items-center gap-4 text-primary">
+                    <div class="size-6">
+                        <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_6_330)">
+                                <path clip-rule="evenodd"
+                                    d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_6_330">
+                                    <rect fill="white" height="48" width="48"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h2 class="text-[#111718] dark:text-white text-xl font-extrabold leading-tight tracking-[-0.015em]">
+                        CreativeBlue</h2>
+                </div>
+                <div class="flex flex-1 justify-end gap-8">
+                    <nav class="hidden md:flex items-center gap-9">
+                        <a class="text-[#111718] dark:text-slate-200 text-sm font-semibold hover:text-primary transition-colors"
+                            href="index.html">Home</a>
+                        <!-- <a class="text-[#111718] dark:text-slate-200 text-sm font-semibold hover:text-primary transition-colors"
+                            href="#">Works</a> -->
+                        <a class="text-primary dark:text-primary text-sm font-bold border-b-2 border-primary"
+                            href="services.html">Services</a>
+                        <a class="text-[#111718] dark:text-slate-200 text-sm font-semibold hover:text-primary transition-colors"
+                            href="about.html">About</a>
+                    </nav>
+                    <button id="theme-toggle"
+                        class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        <span class="material-symbols-outlined text-[#111718] dark:text-white text-xl">dark_mode</span>
+                    </button>
+                    <a href="hire.html"
+                        class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-transform">
+                        Hire Me
+                    </a>
+                </div>
+            </header>
+            <main class="flex-1">
+                <section class="bg-white dark:bg-background-dark py-20" data-animate="slide-up">
+                    <div class="max-w-[1200px] mx-auto px-10">
+                        <div class="flex flex-col items-center text-center space-y-4" data-animate="fade-in">
+                            <span class="text-primary font-bold tracking-widest uppercase text-sm">Expertise</span>
+                            <h1
+                                class="text-[#111718] dark:text-white text-4xl md:text-6xl font-black leading-tight tracking-tight">
+                                How I Can <span class="text-primary">Help You</span>
+                            </h1>
+                            <p
+                                class="text-slate-500 dark:text-slate-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                                Transforming complex problems into elegant, user-centric solutions through a disciplined
+                                design process.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <section class="max-w-[1200px] mx-auto px-10 pb-32" data-animate="fade-in">
+                    <div class="grid grid-cols-1 gap-16">
+                        <div
+                            class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-100 dark:border-slate-800 shadow-xl service-card-hover flex flex-col md:flex-row" data-animate="slide-up">
+                            <div class="md:w-1/3 p-10 bg-primary/5 flex flex-col justify-between">
+                                <div>
+                                    <div
+                                        class="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-primary/20">
+                                        <span class="material-symbols-outlined text-4xl">dashboard</span>
+                                    </div>
+                                    <h3 class="text-3xl font-black text-[#111718] dark:text-white mb-4">UI/UX Design
+                                    </h3>
+                                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                                        Crafting intuitive interfaces that delight users while achieving business
+                                        objectives through research and visual excellence.
+                                    </p>
+                                </div>
+                                <button
+                                    class="mt-8 md:mt-0 flex items-center justify-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                                    Start a Project <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                </button>
+                            </div>
+                            <div class="flex-1 p-10 grid grid-cols-1 md:grid-cols-2 gap-10">
+                                <div>
+                                    <h4
+                                        class="text-primary font-extrabold uppercase text-xs tracking-widest mb-4 flex items-center gap-2">
+                                        <span class="w-8 h-[2px] bg-primary"></span> Process
+                                    </h4>
+                                    <ul class="space-y-6">
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">01</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">User Research</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Understanding user
+                                                    behaviors and pain points.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">02</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Wireframing</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Building
+                                                    structural blueprints for interactions.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">03</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Visual Design</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Applying
+                                                    aesthetics, typography, and color.</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4
+                                        class="text-primary font-extrabold uppercase text-xs tracking-widest mb-4 flex items-center gap-2">
+                                        <span class="w-8 h-[2px] bg-primary"></span> Deliverables
+                                    </h4>
+                                    <ul class="space-y-3">
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">High-fidelity Figma prototypes</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Comprehensive Design System</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">User Journey Maps</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Usability Testing Reports</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Responsive Web Assets</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-100 dark:border-slate-800 shadow-xl service-card-hover flex flex-col md:flex-row-reverse">
+                            <div class="md:w-1/3 p-10 bg-primary/5 flex flex-col justify-between">
+                                <div>
+                                    <div
+                                        class="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-primary/20">
+                                        <span class="material-symbols-outlined text-4xl">style</span>
+                                    </div>
+                                    <h3 class="text-3xl font-black text-[#111718] dark:text-white mb-4">Branding</h3>
+                                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                                        Defining a unique visual identity that speaks to your audience and
+                                        differentiates your product in the market.
+                                    </p>
+                                </div>
+                                <button
+                                    class="mt-8 md:mt-0 flex items-center justify-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                                    Start a Project <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                </button>
+                            </div>
+                            <div class="flex-1 p-10 grid grid-cols-1 md:grid-cols-2 gap-10">
+                                <div>
+                                    <h4
+                                        class="text-primary font-extrabold uppercase text-xs tracking-widest mb-4 flex items-center gap-2">
+                                        <span class="w-8 h-[2px] bg-primary"></span> Process
+                                    </h4>
+                                    <ul class="space-y-6">
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">01</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Discovery</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Analyzing brand
+                                                    values and market positioning.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">02</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Concepting</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Developing logo
+                                                    marks and visual metaphors.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">03</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Execution</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Finalizing assets
+                                                    and brand documentation.</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4
+                                        class="text-primary font-extrabold uppercase text-xs tracking-widest mb-4 flex items-center gap-2">
+                                        <span class="w-8 h-[2px] bg-primary"></span> Deliverables
+                                    </h4>
+                                    <ul class="space-y-3">
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Primary &amp; Secondary Logos</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Brand Guidelines (PDF)</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Color &amp; Typography Palette</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Social Media Kit</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Stationery Templates</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-100 dark:border-slate-800 shadow-xl service-card-hover flex flex-col md:flex-row" data-animate="slide-up">
+                            <div class="md:w-1/3 p-10 bg-primary/5 flex flex-col justify-between">
+                                <div>
+                                    <div
+                                        class="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-primary/20">
+                                        <span class="material-symbols-outlined text-4xl">lightbulb</span>
+                                    </div>
+                                    <h3 class="text-3xl font-black text-[#111718] dark:text-white mb-4">Product Strategy
+                                    </h3>
+                                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                                        Aligning design efforts with business goals to ensure the final product delivers
+                                        measurable value and solves real problems.
+                                    </p>
+                                </div>
+                                <button
+                                    class="mt-8 md:mt-0 flex items-center justify-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                                    Start a Project <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                </button>
+                            </div>
+                            <div class="flex-1 p-10 grid grid-cols-1 md:grid-cols-2 gap-10">
+                                <div>
+                                    <h4
+                                        class="text-primary font-extrabold uppercase text-xs tracking-widest mb-4 flex items-center gap-2">
+                                        <span class="w-8 h-[2px] bg-primary"></span> Process
+                                    </h4>
+                                    <ul class="space-y-6">
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">01</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Analysis</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Competitive audit
+                                                    and market gap identification.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">02</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Roadmapping</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Defining
+                                                    milestones and MVP scope.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex gap-4">
+                                            <div class="text-primary font-black text-xl">03</div>
+                                            <div>
+                                                <p class="font-bold dark:text-white">Metrics</p>
+                                                <p class="text-sm text-slate-500 dark:text-slate-400">Setting KPIs for
+                                                    design performance success.</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4
+                                        class="text-primary font-extrabold uppercase text-xs tracking-widest mb-4 flex items-center gap-2">
+                                        <span class="w-8 h-[2px] bg-primary"></span> Deliverables
+                                    </h4>
+                                    <ul class="space-y-3">
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Product Roadmap</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Persona Documents</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Competitive Analysis Report</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Value Proposition Canvas</span>
+                                        </li>
+                                        <li class="flex items-center gap-3 text-slate-600 dark:text-slate-300">
+                                            <span
+                                                class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                                            <span class="text-sm font-medium">Feature Prioritization List</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section
+                    class="bg-primary mx-4 md:mx-10 my-20 rounded-[2rem] p-12 md:p-20 text-center text-white relative overflow-hidden" data-animate="scale-in">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+                    <div class="absolute bottom-0 left-0 w-48 h-48 bg-white/10 rounded-full -ml-24 -mb-24"></div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6 relative z-10">Ready to level up your product?</h2>
+                    <p class="text-white/90 text-lg md:text-xl mb-10 max-w-2xl mx-auto relative z-10">
+                        Choose a service that fits your needs or contact me for a custom package tailored to your goals.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-4 relative z-10">
+                        <button
+                            class="bg-white text-primary px-10 py-4 rounded-full font-extrabold text-lg shadow-xl hover:scale-105 transition-transform">
+                            Schedule a Free Call
+                        </button>
+                        <button
+                            class="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-extrabold text-lg hover:bg-white/10 transition-colors">
+                            View Portfolio
+                        </button>
+                    </div>
+                </section>
+            </main>
+            <footer
+                class="bg-white dark:bg-background-dark border-t border-slate-100 dark:border-slate-800 py-12 px-10">
+                <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-3xl">pentagon</span>
+                        <span class="text-xl font-black dark:text-white">CreativeBlue</span>
+                    </div>
+                    <div class="flex gap-8">
+                        <a class="text-slate-400 hover:text-primary transition-colors text-sm font-semibold"
+                            href="#">Twitter</a>
+                        <a class="text-slate-400 hover:text-primary transition-colors text-sm font-semibold"
+                            href="#">LinkedIn</a>
+                        <a class="text-slate-400 hover:text-primary transition-colors text-sm font-semibold"
+                            href="#">Dribbble</a>
+                        <a class="text-slate-400 hover:text-primary transition-colors text-sm font-semibold"
+                            href="#">Behance</a>
+                    </div>
+                    <p class="text-slate-400 text-sm">© 2024 CreativeBlue. All rights reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="src/js/theme-toggle.js"></script>
+    <script src="src/js/scroll-animation.js"></script>
+</body>
+
+</html>
